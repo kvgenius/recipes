@@ -83,3 +83,4 @@ One line per recipe: file, title, total time, tags.
 - `recipes/buttermilk-pancakes-for-one.md`: Buttermilk Pancakes for One, 20m, breakfast, pancakes, buttermilk, single-serving
 - `recipes/thai-strip-steak-with-sweet-soy-chili-sauce.md`: Thai Strip Steak with Sweet Soy Chili Sauce, beef, steak, thai, reverse-sear, marinade, dinner
 - `recipes/slow-cooker-creamed-corn.md`: Slow Cooker Creamed Corn, side-dish, corn, slow-cooker, thanksgiving, make-ahead
+- `recipes/stuffed-crust-pepperoni-pizza-dip.md`: Stuffed Crust Pepperoni Pizza Dip, pizza, dip, appetizer, pepperoni, stuffed-crust
