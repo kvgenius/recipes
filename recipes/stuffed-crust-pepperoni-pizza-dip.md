@@ -9,7 +9,7 @@ tags: [pizza, dip, appetizer, pepperoni, stuffed-crust]
 - 16 oz pizza dough ball
 - 4 pieces string cheese, cut into 16 pieces
 - 1 cup pepperoni slices
-- 2 cups pizza sauce
+- 1 jar pizza sauce, 14 oz
 - 8 oz cream cheese, room temperature
 - 1 tbsp Italian seasoning
 - 1 cup grated mozzarella
