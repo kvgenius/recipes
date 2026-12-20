@@ -85,3 +85,4 @@ One line per recipe: file, title, total time, tags.
 - `recipes/slow-cooker-creamed-corn.md`: Slow Cooker Creamed Corn, side-dish, corn, slow-cooker, thanksgiving, make-ahead
 - `recipes/stuffed-crust-pepperoni-pizza-dip.md`: Stuffed Crust Pepperoni Pizza Dip, pizza, dip, appetizer, pepperoni, stuffed-crust
 - `recipes/spicy-mango-margarita.md`: Spicy Mango Margarita, drink, cocktail, mexican, mango, spicy
+- `recipes/croque-monsieur.md`: Croque Monsieur, sandwich, ham, cheese, french, lunch
